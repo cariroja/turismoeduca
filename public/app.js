@@ -1962,6 +1962,290 @@ function showVocabulario() {
         { es: 'Corazón', pt: 'Coração' },
         { es: 'Pelo/Cabello', pt: 'Cabelo' }
       ]
+    },
+    enRestaurante: {
+      title: { es: '🍽️ En el Restaurante', pt: '🍽️ No Restaurante' },
+      words: [
+        { es: 'Una mesa para dos, por favor', pt: 'Uma mesa para dois, por favor' },
+        { es: '¿Tienen menú en español?', pt: 'Tem cardápio em espanhol?' },
+        { es: '¿Cuál es el plato del día?', pt: 'Qual é o prato do dia?' },
+        { es: '¿Qué me recomienda?', pt: 'O que você recomenda?' },
+        { es: 'Soy alérgico al camarón', pt: 'Sou alérgico a camarão' },
+        { es: 'Sin gluten, por favor', pt: 'Sem glúten, por favor' },
+        { es: 'Sin lactosa', pt: 'Sem lactose' },
+        { es: '¿Tiene opciones vegetarianas?', pt: 'Tem opções vegetarianas?' },
+        { es: 'Quisiera ordenar', pt: 'Gostaria de pedir' },
+        { es: 'Eso no es lo que pedí', pt: 'Isso não é o que eu pedi' },
+        { es: 'Está muy salado', pt: 'Está muito salgado' },
+        { es: 'Está delicioso', pt: 'Está delicioso' },
+        { es: 'La cuenta, por favor', pt: 'A conta, por favor' },
+        { es: '¿Aceptan tarjeta?', pt: 'Aceitam cartão?' },
+        { es: '¿Se puede pagar con PIX?', pt: 'Pode pagar com PIX?' },
+        { es: '¿La propina está incluida?', pt: 'A gorjeta está incluída?' },
+        { es: 'Un vaso de agua', pt: 'Um copo de água' },
+        { es: 'Otra cerveza, por favor', pt: 'Mais uma cerveja, por favor' },
+        { es: '¿Tienen postre?', pt: 'Tem sobremesa?' },
+        { es: 'Para llevar', pt: 'Para viagem' }
+      ]
+    },
+    enLaPlaya: {
+      title: { es: '🏖️ En la Playa', pt: '🏖️ Na Praia' },
+      words: [
+        { es: '¿Cuánto cuesta alquilar la silla?', pt: 'Quanto custa alugar a cadeira?' },
+        { es: '¿Alquilan sombrilla?', pt: 'Alugam guarda-sol?' },
+        { es: '¿Es seguro nadar aquí?', pt: 'É seguro nadar aqui?' },
+        { es: '¿Hay salvavidas?', pt: 'Tem salva-vidas?' },
+        { es: '¿A qué hora sube la marea?', pt: 'Que horas a maré sobe?' },
+        { es: 'El mar está muy agitado', pt: 'O mar está muito agitado' },
+        { es: '¿Hay agua viva/medusas?', pt: 'Tem água-viva?' },
+        { es: 'Me picó algo', pt: 'Algo me picou' },
+        { es: '¿Dónde hay baños?', pt: 'Onde tem banheiro?' },
+        { es: '¿Dónde hay duchas?', pt: 'Onde tem chuveiro?' },
+        { es: 'Necesito protector solar', pt: 'Preciso de protetor solar' },
+        { es: '¿Venden agua?', pt: 'Vendem água?' },
+        { es: 'Un coctel de camarón', pt: 'Um coquetel de camarão' },
+        { es: 'Un agua de coco', pt: 'Uma água de coco' },
+        { es: 'Una caipirinha', pt: 'Uma caipirinha' },
+        { es: '¿Cuándo es la puesta de sol?', pt: 'Quando é o pôr do sol?' },
+        { es: '¿Esta playa tiene bandera azul?', pt: 'Esta praia tem bandeira azul?' },
+        { es: '¿Se puede hacer surf aquí?', pt: 'Pode fazer surf aqui?' }
+      ]
+    },
+    tecnologia: {
+      title: { es: '📱 Tecnología y WiFi', pt: '📱 Tecnologia e WiFi' },
+      words: [
+        { es: '¿Tienen WiFi?', pt: 'Tem WiFi?' },
+        { es: '¿Cuál es la contraseña?', pt: 'Qual é a senha?' },
+        { es: 'No funciona el WiFi', pt: 'O WiFi não está funcionando' },
+        { es: '¿Dónde puedo cargar mi celular?', pt: 'Onde posso carregar meu celular?' },
+        { es: '¿Tienen cargador?', pt: 'Tem carregador?' },
+        { es: 'Mi batería está baja', pt: 'Minha bateria está baixa' },
+        { es: '¿Funciona el chip argentino aquí?', pt: 'O chip argentino funciona aqui?' },
+        { es: '¿Dónde compro un chip brasileño?', pt: 'Onde compro um chip brasileiro?' },
+        { es: '¿Cuánto cuesta internet móvil?', pt: 'Quanto custa internet móvel?' },
+        { es: '¿Aceptan pago por app?', pt: 'Aceitam pagamento por app?' },
+        { es: '¿Tienen código QR?', pt: 'Tem código QR?' },
+        { es: 'No tengo señal', pt: 'Não tenho sinal' },
+        { es: '¿Cómo descargo esta app?', pt: 'Como baixo esse app?' }
+      ]
+    },
+    uberTaxi: {
+      title: { es: '🚕 Uber, Taxi y Transporte', pt: '🚕 Uber, Táxi e Transporte' },
+      words: [
+        { es: '¿Puede pedir un Uber?', pt: 'Pode chamar um Uber?' },
+        { es: 'Voy a esta dirección', pt: 'Vou para este endereço' },
+        { es: '¿Cuánto demora?', pt: 'Quanto tempo demora?' },
+        { es: '¿Cuánto cuesta hasta el centro?', pt: 'Quanto custa até o centro?' },
+        { es: 'Pare aquí, por favor', pt: 'Pare aqui, por favor' },
+        { es: 'Un poco más adelante', pt: 'Um pouco mais na frente' },
+        { es: 'A la derecha', pt: 'Na direita' },
+        { es: 'A la izquierda', pt: 'Na esquerda' },
+        { es: 'Siga recto', pt: 'Siga reto' },
+        { es: '¿Tiene cambio?', pt: 'Tem troco?' },
+        { es: '¿Acepta tarjeta?', pt: 'Aceita cartão?' },
+        { es: 'El aire acondicionado, por favor', pt: 'O ar condicionado, por favor' },
+        { es: '¿Puede abrir la ventana?', pt: 'Pode abrir a janela?' },
+        { es: '¿Puede bajar la música?', pt: 'Pode abaixar a música?' },
+        { es: 'Somos cuatro personas', pt: 'Somos quatro pessoas' },
+        { es: '¿Cabe el equipaje?', pt: 'Cabe a bagagem?' },
+        { es: '¿Dónde está el punto de Uber?', pt: 'Onde é o ponto de Uber?' }
+      ]
+    },
+    pagosYPix: {
+      title: { es: '💳 Pagos, PIX y Dinero', pt: '💳 Pagamentos, PIX e Dinheiro' },
+      words: [
+        { es: '¿Aceptan PIX?', pt: 'Aceitam PIX?' },
+        { es: '¿Cuál es la clave PIX?', pt: 'Qual é a chave PIX?' },
+        { es: '¿Puedo pagar en pesos?', pt: 'Posso pagar em pesos?' },
+        { es: '¿Dónde hay casa de cambio?', pt: 'Onde tem casa de câmbio?' },
+        { es: '¿A cuánto está el dólar?', pt: 'Quanto está o dólar?' },
+        { es: '¿A cuánto está el peso?', pt: 'Quanto está o peso?' },
+        { es: 'Quiero cambiar dólares', pt: 'Quero trocar dólares' },
+        { es: 'Necesito un cajero automático', pt: 'Preciso de um caixa eletrônico' },
+        { es: 'Mi tarjeta no funciona', pt: 'Meu cartão não funciona' },
+        { es: '¿Aceptan tarjeta internacional?', pt: 'Aceitam cartão internacional?' },
+        { es: '¿Débito o crédito?', pt: 'Débito ou crédito?' },
+        { es: 'En una cuota', pt: 'Em uma vez' },
+        { es: '¿Puedo pagar en cuotas?', pt: 'Posso parcelar?' },
+        { es: '¿Tiene cambio de cien?', pt: 'Tem troco de cem?' },
+        { es: 'Quédese con el vuelto', pt: 'Pode ficar com o troco' },
+        { es: 'El recibo, por favor', pt: 'O recibo, por favor' }
+      ]
+    },
+    expresionesBrasilenas: {
+      title: { es: '🇧🇷 Expresiones Brasileñas', pt: '🇧🇷 Expressões Brasileiras' },
+      words: [
+        { es: '¡Qué padre!/¡Genial!', pt: 'Que legal!' },
+        { es: '¡Qué lindo!', pt: 'Que lindo!' },
+        { es: 'Está bien/OK', pt: 'Beleza/Tá bom' },
+        { es: 'No hay problema', pt: 'Sem problema' },
+        { es: '¿Todo bien?', pt: 'Tudo bem?' },
+        { es: 'Todo bien', pt: 'Tudo bem/Tudo certo' },
+        { es: '¿En serio?', pt: 'Sério?' },
+        { es: '¡Qué buena onda!', pt: 'Que massa!' },
+        { es: 'No tengo idea', pt: 'Não faço ideia' },
+        { es: '¡Es broma!', pt: 'É brincadeira!' },
+        { es: 'No te preocupes', pt: 'Fica tranquilo' },
+        { es: 'Relájate', pt: 'Relaxa' },
+        { es: '¡Espera!', pt: 'Espera aí!' },
+        { es: 'Dame un momento', pt: 'Me dá um minuto' },
+        { es: 'No me acuerdo', pt: 'Não lembro' },
+        { es: '¿Cómo se dice...?', pt: 'Como se diz...?' },
+        { es: 'No entiendo', pt: 'Não entendo' },
+        { es: 'Habla más despacio', pt: 'Fala mais devagar' },
+        { es: '¿Puedes repetir?', pt: 'Pode repetir?' },
+        { es: 'Más o menos', pt: 'Mais ou menos' }
+      ]
+    },
+    emergenciasDetalle: {
+      title: { es: '🚨 Emergencias Detalladas', pt: '🚨 Emergências Detalhadas' },
+      words: [
+        { es: '¡Ayuda!', pt: 'Socorro!' },
+        { es: 'Llame a la policía', pt: 'Chame a polícia' },
+        { es: 'Llame a una ambulancia', pt: 'Chame uma ambulância' },
+        { es: 'Hubo un accidente', pt: 'Houve um acidente' },
+        { es: 'Me robaron la cartera', pt: 'Roubaram minha carteira' },
+        { es: 'Perdí mi pasaporte', pt: 'Perdi meu passaporte' },
+        { es: '¿Dónde está el consulado argentino?', pt: 'Onde fica o consulado argentino?' },
+        { es: 'Necesito hacer una denuncia', pt: 'Preciso fazer um boletim de ocorrência' },
+        { es: 'Me siento mal', pt: 'Estou passando mal' },
+        { es: 'Tengo fiebre', pt: 'Estou com febre' },
+        { es: 'Me duele aquí', pt: 'Dói aqui' },
+        { es: 'Soy diabético', pt: 'Sou diabético' },
+        { es: 'Tengo presión alta', pt: 'Tenho pressão alta' },
+        { es: 'Necesito mi medicamento', pt: 'Preciso do meu remédio' },
+        { es: '¿Dónde está el hospital más cercano?', pt: 'Onde fica o hospital mais perto?' },
+        { es: 'Mi hijo se perdió', pt: 'Meu filho se perdeu' },
+        { es: 'Estoy perdido/a', pt: 'Estou perdido/a' }
+      ]
+    },
+    farmacia: {
+      title: { es: '💊 En la Farmacia', pt: '💊 Na Farmácia' },
+      words: [
+        { es: 'Necesito algo para el dolor de cabeza', pt: 'Preciso de algo para dor de cabeça' },
+        { es: 'Tengo dolor de estómago', pt: 'Estou com dor de estômago' },
+        { es: 'Tengo diarrea', pt: 'Estou com diarreia' },
+        { es: 'Estoy resfriado', pt: 'Estou resfriado' },
+        { es: 'Tengo alergia', pt: 'Estou com alergia' },
+        { es: 'Necesito protector solar', pt: 'Preciso de protetor solar' },
+        { es: 'Repelente de mosquitos', pt: 'Repelente de mosquito' },
+        { es: 'Curitas/Banditas', pt: 'Band-aid/Curativo' },
+        { es: 'Alcohol', pt: 'Álcool' },
+        { es: 'Pastillas para la garganta', pt: 'Pastilhas para a garganta' },
+        { es: 'Gotas para los ojos', pt: 'Colírio' },
+        { es: '¿Necesita receta?', pt: 'Precisa de receita?' },
+        { es: 'Antiinflamatorio', pt: 'Anti-inflamatório' },
+        { es: 'Analgésico', pt: 'Analgésico' },
+        { es: '¿Cada cuántas horas?', pt: 'De quantas em quantas horas?' }
+      ]
+    },
+    fotosRedes: {
+      title: { es: '📸 Fotos y Redes Sociales', pt: '📸 Fotos e Redes Sociais' },
+      words: [
+        { es: '¿Puede sacarnos una foto?', pt: 'Pode tirar uma foto nossa?' },
+        { es: '¿Puedo tomarle una foto?', pt: 'Posso tirar uma foto sua?' },
+        { es: '¿Se puede tomar fotos aquí?', pt: 'Pode tirar fotos aqui?' },
+        { es: 'Una más, por favor', pt: 'Mais uma, por favor' },
+        { es: '¿Cuál es tu Instagram?', pt: 'Qual é seu Instagram?' },
+        { es: 'Te sigo en Instagram', pt: 'Te sigo no Instagram' },
+        { es: '¿Tienes WhatsApp?', pt: 'Tem WhatsApp?' },
+        { es: 'Te mando las fotos', pt: 'Te mando as fotos' },
+        { es: '¿Dónde queda ese lugar de la foto?', pt: 'Onde fica esse lugar da foto?' },
+        { es: '¡Qué vista increíble!', pt: 'Que vista incrível!' },
+        { es: 'El mejor ángulo es aquí', pt: 'O melhor ângulo é aqui' },
+        { es: '¿A qué hora hay mejor luz?', pt: 'Que horas tem melhor luz?' }
+      ]
+    },
+    comprasDetalle: {
+      title: { es: '🛍️ Comprando Ropa y Souvenirs', pt: '🛍️ Comprando Roupas e Souvenirs' },
+      words: [
+        { es: '¿Puedo probármelo?', pt: 'Posso experimentar?' },
+        { es: '¿Dónde está el probador?', pt: 'Onde é o provador?' },
+        { es: '¿Tiene talle más grande?', pt: 'Tem tamanho maior?' },
+        { es: '¿Tiene talle más chico?', pt: 'Tem tamanho menor?' },
+        { es: 'Me queda chico', pt: 'Ficou pequeno' },
+        { es: 'Me queda grande', pt: 'Ficou grande' },
+        { es: 'Me queda perfecto', pt: 'Ficou perfeito' },
+        { es: '¿Hay otro color?', pt: 'Tem outra cor?' },
+        { es: '¿Cuánto cuesta esto?', pt: 'Quanto custa isso?' },
+        { es: '¿Tiene descuento?', pt: 'Tem desconto?' },
+        { es: '¿Puede hacer mejor precio?', pt: 'Pode fazer melhor preço?' },
+        { es: 'Es muy caro', pt: 'É muito caro' },
+        { es: 'Lo llevo', pt: 'Vou levar' },
+        { es: 'Solo estoy mirando', pt: 'Só estou olhando' },
+        { es: '¿Tienen souvenirs?', pt: 'Tem souvenirs?' },
+        { es: '¿Es artesanía local?', pt: 'É artesanato local?' },
+        { es: '¿Hacen envío a Argentina?', pt: 'Fazem envio para Argentina?' }
+      ]
+    },
+    paseosBc: {
+      title: { es: '🎡 Paseos en Balneário Camboriú', pt: '🎡 Passeios em Balneário Camboriú' },
+      words: [
+        { es: '¿A qué hora sale el teleférico?', pt: 'Que horas sai o bondinho?' },
+        { es: '¿Cuánto cuesta el Cristo Luz?', pt: 'Quanto custa o Cristo Luz?' },
+        { es: 'Quiero ir al Parque Unipraias', pt: 'Quero ir ao Parque Unipraias' },
+        { es: '¿Dónde está la rueda gigante?', pt: 'Onde fica a roda gigante?' },
+        { es: '¿Hay paseo en barco?', pt: 'Tem passeio de barco?' },
+        { es: '¿A qué hora es el show de luces?', pt: 'Que horas é o show de luzes?' },
+        { es: '¿Cómo llego a Laranjeiras?', pt: 'Como chego em Laranjeiras?' },
+        { es: '¿El paseo incluye almuerzo?', pt: 'O passeio inclui almoço?' },
+        { es: 'Quiero reservar para mañana', pt: 'Quero reservar para amanhã' },
+        { es: '¿Hacen descuento para niños?', pt: 'Fazem desconto para crianças?' },
+        { es: '¿Tiene estacionamiento?', pt: 'Tem estacionamento?' },
+        { es: '¿Se puede ir caminando?', pt: 'Dá para ir a pé?' },
+        { es: '¿Vale la pena la vista?', pt: 'Vale a pena a vista?' },
+        { es: '¿Hasta qué hora está abierto?', pt: 'Até que horas está aberto?' }
+      ]
+    },
+    vidaNocturna: {
+      title: { es: '🌙 Vida Nocturna', pt: '🌙 Vida Noturna' },
+      words: [
+        { es: '¿Dónde hay buenos bares?', pt: 'Onde tem bons bares?' },
+        { es: '¿Hay que hacer fila?', pt: 'Tem que fazer fila?' },
+        { es: '¿Cuánto cuesta la entrada?', pt: 'Quanto é a entrada?' },
+        { es: '¿Hay consumición mínima?', pt: 'Tem consumação mínima?' },
+        { es: '¿Qué tipo de música tocan?', pt: 'Que tipo de música toca?' },
+        { es: '¿A qué hora cierra?', pt: 'Que horas fecha?' },
+        { es: '¿Hay código de vestimenta?', pt: 'Tem dress code?' },
+        { es: 'Una cerveza, por favor', pt: 'Uma cerveja, por favor' },
+        { es: 'Un trago/cóctel', pt: 'Um drink/coquetel' },
+        { es: '¿Qué drink me recomiendan?', pt: 'Que drink vocês recomendam?' },
+        { es: '¿Dónde está el baño?', pt: 'Onde é o banheiro?' },
+        { es: '¿Puedo pagar con tarjeta?', pt: 'Posso pagar com cartão?' },
+        { es: '¿Hay Uber a esta hora?', pt: 'Tem Uber a essa hora?' }
+      ]
+    },
+    ninos: {
+      title: { es: '👶 Viajando con Niños', pt: '👶 Viajando com Crianças' },
+      words: [
+        { es: '¿Tienen menú infantil?', pt: 'Tem menu infantil?' },
+        { es: '¿Hay silla para bebé?', pt: 'Tem cadeirinha de bebê?' },
+        { es: '¿Dónde puedo cambiar pañales?', pt: 'Onde posso trocar fraldas?' },
+        { es: 'Necesito pañales', pt: 'Preciso de fraldas' },
+        { es: 'Leche para bebé', pt: 'Leite para bebê' },
+        { es: '¿Hay parque infantil?', pt: 'Tem parquinho?' },
+        { es: '¿Es apto para niños?', pt: 'É indicado para crianças?' },
+        { es: '¿A partir de qué edad?', pt: 'A partir de que idade?' },
+        { es: '¿Los niños pagan entrada?', pt: 'Crianças pagam entrada?' },
+        { es: 'Mi hijo tiene hambre', pt: 'Meu filho está com fome' },
+        { es: '¿Tienen helado?', pt: 'Tem sorvete?' },
+        { es: '¿Hay playa tranquila para niños?', pt: 'Tem praia tranquila para crianças?' }
+      ]
+    },
+    saludYBienestar: {
+      title: { es: '🧘 Salud y Bienestar', pt: '🧘 Saúde e Bem-estar' },
+      words: [
+        { es: '¿Dónde hay gimnasio?', pt: 'Onde tem academia?' },
+        { es: '¿Cuánto cuesta la clase?', pt: 'Quanto custa a aula?' },
+        { es: '¿Hay clases de yoga?', pt: 'Tem aulas de yoga?' },
+        { es: 'Quiero un masaje', pt: 'Quero uma massagem' },
+        { es: '¿Tienen spa?', pt: 'Tem spa?' },
+        { es: '¿Hay piscina?', pt: 'Tem piscina?' },
+        { es: '¿Hay sauna?', pt: 'Tem sauna?' },
+        { es: '¿Dónde puedo correr?', pt: 'Onde posso correr?' },
+        { es: '¿Hay ciclovía?', pt: 'Tem ciclovia?' },
+        { es: '¿Alquilan bicicletas?', pt: 'Alugam bicicletas?' }
+      ]
     }
   };
 
@@ -2601,6 +2885,276 @@ function getVocabularyData() {
         { es: 'Tobillo', pt: 'Tornozelo' },
         { es: 'Corazón', pt: 'Coração' },
         { es: 'Pelo/Cabello', pt: 'Cabelo' }
+      ]
+    },
+    enRestaurante: {
+      words: [
+        { es: 'Una mesa para dos, por favor', pt: 'Uma mesa para dois, por favor' },
+        { es: '¿Tienen menú en español?', pt: 'Tem cardápio em espanhol?' },
+        { es: '¿Cuál es el plato del día?', pt: 'Qual é o prato do dia?' },
+        { es: '¿Qué me recomienda?', pt: 'O que você recomenda?' },
+        { es: 'Soy alérgico al camarón', pt: 'Sou alérgico a camarão' },
+        { es: 'Sin gluten, por favor', pt: 'Sem glúten, por favor' },
+        { es: 'Sin lactosa', pt: 'Sem lactose' },
+        { es: '¿Tiene opciones vegetarianas?', pt: 'Tem opções vegetarianas?' },
+        { es: 'Quisiera ordenar', pt: 'Gostaria de pedir' },
+        { es: 'Eso no es lo que pedí', pt: 'Isso não é o que eu pedi' },
+        { es: 'Está muy salado', pt: 'Está muito salgado' },
+        { es: 'Está delicioso', pt: 'Está delicioso' },
+        { es: 'La cuenta, por favor', pt: 'A conta, por favor' },
+        { es: '¿Aceptan tarjeta?', pt: 'Aceitam cartão?' },
+        { es: '¿Se puede pagar con PIX?', pt: 'Pode pagar com PIX?' },
+        { es: '¿La propina está incluida?', pt: 'A gorjeta está incluída?' },
+        { es: 'Un vaso de agua', pt: 'Um copo de água' },
+        { es: 'Otra cerveza, por favor', pt: 'Mais uma cerveja, por favor' },
+        { es: '¿Tienen postre?', pt: 'Tem sobremesa?' },
+        { es: 'Para llevar', pt: 'Para viagem' }
+      ]
+    },
+    enLaPlaya: {
+      words: [
+        { es: '¿Cuánto cuesta alquilar la silla?', pt: 'Quanto custa alugar a cadeira?' },
+        { es: '¿Alquilan sombrilla?', pt: 'Alugam guarda-sol?' },
+        { es: '¿Es seguro nadar aquí?', pt: 'É seguro nadar aqui?' },
+        { es: '¿Hay salvavidas?', pt: 'Tem salva-vidas?' },
+        { es: '¿A qué hora sube la marea?', pt: 'Que horas a maré sobe?' },
+        { es: 'El mar está muy agitado', pt: 'O mar está muito agitado' },
+        { es: '¿Hay agua viva/medusas?', pt: 'Tem água-viva?' },
+        { es: 'Me picó algo', pt: 'Algo me picou' },
+        { es: '¿Dónde hay baños?', pt: 'Onde tem banheiro?' },
+        { es: '¿Dónde hay duchas?', pt: 'Onde tem chuveiro?' },
+        { es: 'Necesito protector solar', pt: 'Preciso de protetor solar' },
+        { es: '¿Venden agua?', pt: 'Vendem água?' },
+        { es: 'Un coctel de camarón', pt: 'Um coquetel de camarão' },
+        { es: 'Un agua de coco', pt: 'Uma água de coco' },
+        { es: 'Una caipirinha', pt: 'Uma caipirinha' },
+        { es: '¿Cuándo es la puesta de sol?', pt: 'Quando é o pôr do sol?' },
+        { es: '¿Esta playa tiene bandera azul?', pt: 'Esta praia tem bandeira azul?' },
+        { es: '¿Se puede hacer surf aquí?', pt: 'Pode fazer surf aqui?' }
+      ]
+    },
+    tecnologia: {
+      words: [
+        { es: '¿Tienen WiFi?', pt: 'Tem WiFi?' },
+        { es: '¿Cuál es la contraseña?', pt: 'Qual é a senha?' },
+        { es: 'No funciona el WiFi', pt: 'O WiFi não está funcionando' },
+        { es: '¿Dónde puedo cargar mi celular?', pt: 'Onde posso carregar meu celular?' },
+        { es: '¿Tienen cargador?', pt: 'Tem carregador?' },
+        { es: 'Mi batería está baja', pt: 'Minha bateria está baixa' },
+        { es: '¿Funciona el chip argentino aquí?', pt: 'O chip argentino funciona aqui?' },
+        { es: '¿Dónde compro un chip brasileño?', pt: 'Onde compro um chip brasileiro?' },
+        { es: '¿Cuánto cuesta internet móvil?', pt: 'Quanto custa internet móvel?' },
+        { es: '¿Aceptan pago por app?', pt: 'Aceitam pagamento por app?' },
+        { es: '¿Tienen código QR?', pt: 'Tem código QR?' },
+        { es: 'No tengo señal', pt: 'Não tenho sinal' },
+        { es: '¿Cómo descargo esta app?', pt: 'Como baixo esse app?' }
+      ]
+    },
+    uberTaxi: {
+      words: [
+        { es: '¿Puede pedir un Uber?', pt: 'Pode chamar um Uber?' },
+        { es: 'Voy a esta dirección', pt: 'Vou para este endereço' },
+        { es: '¿Cuánto demora?', pt: 'Quanto tempo demora?' },
+        { es: '¿Cuánto cuesta hasta el centro?', pt: 'Quanto custa até o centro?' },
+        { es: 'Pare aquí, por favor', pt: 'Pare aqui, por favor' },
+        { es: 'Un poco más adelante', pt: 'Um pouco mais na frente' },
+        { es: 'A la derecha', pt: 'Na direita' },
+        { es: 'A la izquierda', pt: 'Na esquerda' },
+        { es: 'Siga recto', pt: 'Siga reto' },
+        { es: '¿Tiene cambio?', pt: 'Tem troco?' },
+        { es: '¿Acepta tarjeta?', pt: 'Aceita cartão?' },
+        { es: 'El aire acondicionado, por favor', pt: 'O ar condicionado, por favor' },
+        { es: '¿Puede abrir la ventana?', pt: 'Pode abrir a janela?' },
+        { es: '¿Puede bajar la música?', pt: 'Pode abaixar a música?' },
+        { es: 'Somos cuatro personas', pt: 'Somos quatro pessoas' },
+        { es: '¿Cabe el equipaje?', pt: 'Cabe a bagagem?' },
+        { es: '¿Dónde está el punto de Uber?', pt: 'Onde é o ponto de Uber?' }
+      ]
+    },
+    pagosYPix: {
+      words: [
+        { es: '¿Aceptan PIX?', pt: 'Aceitam PIX?' },
+        { es: '¿Cuál es la clave PIX?', pt: 'Qual é a chave PIX?' },
+        { es: '¿Puedo pagar en pesos?', pt: 'Posso pagar em pesos?' },
+        { es: '¿Dónde hay casa de cambio?', pt: 'Onde tem casa de câmbio?' },
+        { es: '¿A cuánto está el dólar?', pt: 'Quanto está o dólar?' },
+        { es: '¿A cuánto está el peso?', pt: 'Quanto está o peso?' },
+        { es: 'Quiero cambiar dólares', pt: 'Quero trocar dólares' },
+        { es: 'Necesito un cajero automático', pt: 'Preciso de um caixa eletrônico' },
+        { es: 'Mi tarjeta no funciona', pt: 'Meu cartão não funciona' },
+        { es: '¿Aceptan tarjeta internacional?', pt: 'Aceitam cartão internacional?' },
+        { es: '¿Débito o crédito?', pt: 'Débito ou crédito?' },
+        { es: 'En una cuota', pt: 'Em uma vez' },
+        { es: '¿Puedo pagar en cuotas?', pt: 'Posso parcelar?' },
+        { es: '¿Tiene cambio de cien?', pt: 'Tem troco de cem?' },
+        { es: 'Quédese con el vuelto', pt: 'Pode ficar com o troco' },
+        { es: 'El recibo, por favor', pt: 'O recibo, por favor' }
+      ]
+    },
+    expresionesBrasilenas: {
+      words: [
+        { es: '¡Qué padre!/¡Genial!', pt: 'Que legal!' },
+        { es: '¡Qué lindo!', pt: 'Que lindo!' },
+        { es: 'Está bien/OK', pt: 'Beleza/Tá bom' },
+        { es: 'No hay problema', pt: 'Sem problema' },
+        { es: '¿Todo bien?', pt: 'Tudo bem?' },
+        { es: 'Todo bien', pt: 'Tudo bem/Tudo certo' },
+        { es: '¿En serio?', pt: 'Sério?' },
+        { es: '¡Qué buena onda!', pt: 'Que massa!' },
+        { es: 'No tengo idea', pt: 'Não faço ideia' },
+        { es: '¡Es broma!', pt: 'É brincadeira!' },
+        { es: 'No te preocupes', pt: 'Fica tranquilo' },
+        { es: 'Relájate', pt: 'Relaxa' },
+        { es: '¡Espera!', pt: 'Espera aí!' },
+        { es: 'Dame un momento', pt: 'Me dá um minuto' },
+        { es: 'No me acuerdo', pt: 'Não lembro' },
+        { es: '¿Cómo se dice...?', pt: 'Como se diz...?' },
+        { es: 'No entiendo', pt: 'Não entendo' },
+        { es: 'Habla más despacio', pt: 'Fala mais devagar' },
+        { es: '¿Puedes repetir?', pt: 'Pode repetir?' },
+        { es: 'Más o menos', pt: 'Mais ou menos' }
+      ]
+    },
+    emergenciasDetalle: {
+      words: [
+        { es: '¡Ayuda!', pt: 'Socorro!' },
+        { es: 'Llame a la policía', pt: 'Chame a polícia' },
+        { es: 'Llame a una ambulancia', pt: 'Chame uma ambulância' },
+        { es: 'Hubo un accidente', pt: 'Houve um acidente' },
+        { es: 'Me robaron la cartera', pt: 'Roubaram minha carteira' },
+        { es: 'Perdí mi pasaporte', pt: 'Perdi meu passaporte' },
+        { es: '¿Dónde está el consulado argentino?', pt: 'Onde fica o consulado argentino?' },
+        { es: 'Necesito hacer una denuncia', pt: 'Preciso fazer um boletim de ocorrência' },
+        { es: 'Me siento mal', pt: 'Estou passando mal' },
+        { es: 'Tengo fiebre', pt: 'Estou com febre' },
+        { es: 'Me duele aquí', pt: 'Dói aqui' },
+        { es: 'Soy diabético', pt: 'Sou diabético' },
+        { es: 'Tengo presión alta', pt: 'Tenho pressão alta' },
+        { es: 'Necesito mi medicamento', pt: 'Preciso do meu remédio' },
+        { es: '¿Dónde está el hospital más cercano?', pt: 'Onde fica o hospital mais perto?' },
+        { es: 'Mi hijo se perdió', pt: 'Meu filho se perdeu' },
+        { es: 'Estoy perdido/a', pt: 'Estou perdido/a' }
+      ]
+    },
+    farmacia: {
+      words: [
+        { es: 'Necesito algo para el dolor de cabeza', pt: 'Preciso de algo para dor de cabeça' },
+        { es: 'Tengo dolor de estómago', pt: 'Estou com dor de estômago' },
+        { es: 'Tengo diarrea', pt: 'Estou com diarreia' },
+        { es: 'Estoy resfriado', pt: 'Estou resfriado' },
+        { es: 'Tengo alergia', pt: 'Estou com alergia' },
+        { es: 'Necesito protector solar', pt: 'Preciso de protetor solar' },
+        { es: 'Repelente de mosquitos', pt: 'Repelente de mosquito' },
+        { es: 'Curitas/Banditas', pt: 'Band-aid/Curativo' },
+        { es: 'Alcohol', pt: 'Álcool' },
+        { es: 'Pastillas para la garganta', pt: 'Pastilhas para a garganta' },
+        { es: 'Gotas para los ojos', pt: 'Colírio' },
+        { es: '¿Necesita receta?', pt: 'Precisa de receita?' },
+        { es: 'Antiinflamatorio', pt: 'Anti-inflamatório' },
+        { es: 'Analgésico', pt: 'Analgésico' },
+        { es: '¿Cada cuántas horas?', pt: 'De quantas em quantas horas?' }
+      ]
+    },
+    fotosRedes: {
+      words: [
+        { es: '¿Puede sacarnos una foto?', pt: 'Pode tirar uma foto nossa?' },
+        { es: '¿Puedo tomarle una foto?', pt: 'Posso tirar uma foto sua?' },
+        { es: '¿Se puede tomar fotos aquí?', pt: 'Pode tirar fotos aqui?' },
+        { es: 'Una más, por favor', pt: 'Mais uma, por favor' },
+        { es: '¿Cuál es tu Instagram?', pt: 'Qual é seu Instagram?' },
+        { es: 'Te sigo en Instagram', pt: 'Te sigo no Instagram' },
+        { es: '¿Tienes WhatsApp?', pt: 'Tem WhatsApp?' },
+        { es: 'Te mando las fotos', pt: 'Te mando as fotos' },
+        { es: '¿Dónde queda ese lugar de la foto?', pt: 'Onde fica esse lugar da foto?' },
+        { es: '¡Qué vista increíble!', pt: 'Que vista incrível!' },
+        { es: 'El mejor ángulo es aquí', pt: 'O melhor ângulo é aqui' },
+        { es: '¿A qué hora hay mejor luz?', pt: 'Que horas tem melhor luz?' }
+      ]
+    },
+    comprasDetalle: {
+      words: [
+        { es: '¿Puedo probármelo?', pt: 'Posso experimentar?' },
+        { es: '¿Dónde está el probador?', pt: 'Onde é o provador?' },
+        { es: '¿Tiene talle más grande?', pt: 'Tem tamanho maior?' },
+        { es: '¿Tiene talle más chico?', pt: 'Tem tamanho menor?' },
+        { es: 'Me queda chico', pt: 'Ficou pequeno' },
+        { es: 'Me queda grande', pt: 'Ficou grande' },
+        { es: 'Me queda perfecto', pt: 'Ficou perfeito' },
+        { es: '¿Hay otro color?', pt: 'Tem outra cor?' },
+        { es: '¿Cuánto cuesta esto?', pt: 'Quanto custa isso?' },
+        { es: '¿Tiene descuento?', pt: 'Tem desconto?' },
+        { es: '¿Puede hacer mejor precio?', pt: 'Pode fazer melhor preço?' },
+        { es: 'Es muy caro', pt: 'É muito caro' },
+        { es: 'Lo llevo', pt: 'Vou levar' },
+        { es: 'Solo estoy mirando', pt: 'Só estou olhando' },
+        { es: '¿Tienen souvenirs?', pt: 'Tem souvenirs?' },
+        { es: '¿Es artesanía local?', pt: 'É artesanato local?' },
+        { es: '¿Hacen envío a Argentina?', pt: 'Fazem envio para Argentina?' }
+      ]
+    },
+    paseosBc: {
+      words: [
+        { es: '¿A qué hora sale el teleférico?', pt: 'Que horas sai o bondinho?' },
+        { es: '¿Cuánto cuesta el Cristo Luz?', pt: 'Quanto custa o Cristo Luz?' },
+        { es: 'Quiero ir al Parque Unipraias', pt: 'Quero ir ao Parque Unipraias' },
+        { es: '¿Dónde está la rueda gigante?', pt: 'Onde fica a roda gigante?' },
+        { es: '¿Hay paseo en barco?', pt: 'Tem passeio de barco?' },
+        { es: '¿A qué hora es el show de luces?', pt: 'Que horas é o show de luzes?' },
+        { es: '¿Cómo llego a Laranjeiras?', pt: 'Como chego em Laranjeiras?' },
+        { es: '¿El paseo incluye almuerzo?', pt: 'O passeio inclui almoço?' },
+        { es: 'Quiero reservar para mañana', pt: 'Quero reservar para amanhã' },
+        { es: '¿Hacen descuento para niños?', pt: 'Fazem desconto para crianças?' },
+        { es: '¿Tiene estacionamiento?', pt: 'Tem estacionamento?' },
+        { es: '¿Se puede ir caminando?', pt: 'Dá para ir a pé?' },
+        { es: '¿Vale la pena la vista?', pt: 'Vale a pena a vista?' },
+        { es: '¿Hasta qué hora está abierto?', pt: 'Até que horas está aberto?' }
+      ]
+    },
+    vidaNocturna: {
+      words: [
+        { es: '¿Dónde hay buenos bares?', pt: 'Onde tem bons bares?' },
+        { es: '¿Hay que hacer fila?', pt: 'Tem que fazer fila?' },
+        { es: '¿Cuánto cuesta la entrada?', pt: 'Quanto é a entrada?' },
+        { es: '¿Hay consumición mínima?', pt: 'Tem consumação mínima?' },
+        { es: '¿Qué tipo de música tocan?', pt: 'Que tipo de música toca?' },
+        { es: '¿A qué hora cierra?', pt: 'Que horas fecha?' },
+        { es: '¿Hay código de vestimenta?', pt: 'Tem dress code?' },
+        { es: 'Una cerveza, por favor', pt: 'Uma cerveja, por favor' },
+        { es: 'Un trago/cóctel', pt: 'Um drink/coquetel' },
+        { es: '¿Qué drink me recomiendan?', pt: 'Que drink vocês recomendam?' },
+        { es: '¿Dónde está el baño?', pt: 'Onde é o banheiro?' },
+        { es: '¿Puedo pagar con tarjeta?', pt: 'Posso pagar com cartão?' },
+        { es: '¿Hay Uber a esta hora?', pt: 'Tem Uber a essa hora?' }
+      ]
+    },
+    ninos: {
+      words: [
+        { es: '¿Tienen menú infantil?', pt: 'Tem menu infantil?' },
+        { es: '¿Hay silla para bebé?', pt: 'Tem cadeirinha de bebê?' },
+        { es: '¿Dónde puedo cambiar pañales?', pt: 'Onde posso trocar fraldas?' },
+        { es: 'Necesito pañales', pt: 'Preciso de fraldas' },
+        { es: 'Leche para bebé', pt: 'Leite para bebê' },
+        { es: '¿Hay parque infantil?', pt: 'Tem parquinho?' },
+        { es: '¿Es apto para niños?', pt: 'É indicado para crianças?' },
+        { es: '¿A partir de qué edad?', pt: 'A partir de que idade?' },
+        { es: '¿Los niños pagan entrada?', pt: 'Crianças pagam entrada?' },
+        { es: 'Mi hijo tiene hambre', pt: 'Meu filho está com fome' },
+        { es: '¿Tienen helado?', pt: 'Tem sorvete?' },
+        { es: '¿Hay playa tranquila para niños?', pt: 'Tem praia tranquila para crianças?' }
+      ]
+    },
+    saludYBienestar: {
+      words: [
+        { es: '¿Dónde hay gimnasio?', pt: 'Onde tem academia?' },
+        { es: '¿Cuánto cuesta la clase?', pt: 'Quanto custa a aula?' },
+        { es: '¿Hay clases de yoga?', pt: 'Tem aulas de yoga?' },
+        { es: 'Quiero un masaje', pt: 'Quero uma massagem' },
+        { es: '¿Tienen spa?', pt: 'Tem spa?' },
+        { es: '¿Hay piscina?', pt: 'Tem piscina?' },
+        { es: '¿Hay sauna?', pt: 'Tem sauna?' },
+        { es: '¿Dónde puedo correr?', pt: 'Onde posso correr?' },
+        { es: '¿Hay ciclovía?', pt: 'Tem ciclovia?' },
+        { es: '¿Alquilan bicicletas?', pt: 'Alugam bicicletas?' }
       ]
     }
   };
